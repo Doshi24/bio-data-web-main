@@ -9,7 +9,7 @@ import { photo } from './photos';
 import { heroImage, myPhoto, reelImages } from './gallery';
 import { preload } from './pages';
 
-const typingTexts = ["Welcome — I’m Monil Hitesh Doshi 👋💼 Let’s connect!"];
+const typingTexts = ["Jai Jinendra 🙏 — I’m Monil Hitesh Doshi"];
 
 const doors = [
   { to: '/about#personal-details', label: 'Personal Details', image: myPhoto(0, 'monil'), position: 'center 25%' },
@@ -36,10 +36,6 @@ function Hero() {
           />
           <div className="text-center md:text-left">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl leading-snug">{typingTexts[0]}</h1>
-            <p className="mx-auto mt-3 max-w-prose text-base leading-relaxed sm:text-lg text-blush md:mx-0">
-              — someone who believes in genuine connections, quiet strength, and consistent growth. Life has taught me the value of patience, hard work, and staying grounded.{' '}
-              I cherish deep bonds, meaningful conversations, and the small joys of everyday moments.
-            </p>
             <p className="mx-auto mt-3 max-w-prose text-lg font-semibold text-haldi md:mx-0">
               Go through this site to know more about me and my family.
             </p>

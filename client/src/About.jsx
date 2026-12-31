@@ -21,7 +21,7 @@ const timelineData = [
   },
   {
     year: '💼 Career & Goals',
-    description: 'Currently working as a Support Developer (Intern), gaining hands-on experience while continuing to learn and grow professionally.',
+    description: 'Currently working as Market Data Analytics [ICRA Analytics], gaining hands-on experience while continuing to learn and grow professionally.',
     image: myPhoto(3, 'goals'),
     ratio: 'aspect-[4/5]',
     position: 'center 30%',

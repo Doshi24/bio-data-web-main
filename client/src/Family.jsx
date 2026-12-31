@@ -49,6 +49,7 @@ const familyData = [
     year: '👧 Siblings',
     description: [
     'Zarna Hitesh Doshi',
+    'Compliance officer',
     'Head–Accounts & Administration',
     'Cost Management Accountant-CMA (Inter cleared)'
             
