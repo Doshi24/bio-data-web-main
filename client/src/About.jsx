@@ -70,6 +70,7 @@ const About = () => {
           <div className="px-5 py-2 text-lg leading-relaxed [&>p]:border-b [&>p]:border-blush [&>p]:py-3 [&>p:last-child]:border-0 [&_strong]:text-wine">
             <p>🏡 <strong>Native Place:</strong> Nananpur, Gujarat</p>
             <p>📍 <strong>Currently Residing:</strong> Mumbai, Maharashtra</p>
+            <p>📏 <strong>Height:</strong> 5'7"</p>
             <p>⚖️ <strong>Zodiac Sign (Rashi):</strong> सिंह राशि (leo zodiac sign)</p>
             <p>🧬 <strong>Gotra:</strong> Kherju</p>
             <p>🕉️ <strong>Religion:</strong>Jain 42 DH-Digamber </p>
